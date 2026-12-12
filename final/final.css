@@ -30,6 +30,11 @@ nav {
   margin: 0 auto;
 }
 
+img {
+  width: 100%;
+  height: auto;
+}
+
 .navi {
   display: flex;
   list-style-type: none;
