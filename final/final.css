@@ -1,0 +1,84 @@
+/* Xander Davis final 12/10/26 */
+
+* {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+}
+
+h1 {
+  text-align: center;
+}
+
+h2 {
+  font-size: 3em;
+  text-align: center;
+}
+
+p {
+  font-size: 1.25em;
+}
+
+nav {
+  border: 1px solid #ddd;
+  background-color: #86c583;
+  border-radius: 8px;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.navi {
+  display: flex;
+  list-style-type: none;
+  justify-content: center;
+  align-items: center;
+  list-style-position: inside;
+  margin: 0 auto;
+  padding: 3px;
+}
+
+.navi li {
+  text-align: center;
+  margin: 2px 8px;
+  font-size: 1em;
+}
+
+.container {
+    background-color: #f7f3f3;
+    border:3px solid grey;
+    padding: 16px;
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.card {
+  padding: 16px;
+  border: 1px solid #ddd;
+  background-color: #86c583;
+  border-radius: 8px;
+}
+
+.span-two {
+  grid-column: 1 / -1;
+}
+
+footer {
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .navi {
+    display: block;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
