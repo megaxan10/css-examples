@@ -76,16 +76,7 @@ img {
 }
 
 form {
-  display: flex;
-}
-
-label{
-  float: left;
-  clear: left;
-  text-align: left;
-}
-input {
-  float: left;
+  display: block;
 }
 
 footer {
