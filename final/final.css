@@ -75,7 +75,7 @@ img {
   grid-column: 1 / -1;
 }
 
-form {
+.vert {
   display: flex;
   flex-direction: column;
 }
