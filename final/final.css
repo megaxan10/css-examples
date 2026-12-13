@@ -75,6 +75,10 @@ img {
   grid-column: 1 / -1;
 }
 
+input {
+  display: block;
+}
+
 footer {
   text-align: center;
 }
